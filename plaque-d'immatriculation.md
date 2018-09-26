@@ -42,11 +42,18 @@ corresponde à telle caractère.
 
 
 
+##logiciel
+   ### logiciel libre :
+        - GOCR (Unix, Windows)
+        - OCRopus (Unix)
+        - Tesseract (Unix, Windows)
+        - CuneiForm (Unix)
 
-## logiciel libre :
-   - GOCR
-   - OCRopus
-   - Tesseract 
+   ### logiciel gratuit mais non libre :
+        - ManaCount (Windows, Mac OS)(Freemium)
+        - Moredata (Windoxs)
+        - MoredataFast (Windows)
+
 
 
 
