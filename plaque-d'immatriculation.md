@@ -42,7 +42,7 @@ corresponde à telle caractère.
 
 
 
-##logiciel
+## logiciel
    ### logiciel libre :
         - GOCR (Unix, Windows)
         - OCRopus (Unix)
