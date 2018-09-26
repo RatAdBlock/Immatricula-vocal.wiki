@@ -50,7 +50,7 @@ corresponde à telle caractère.
         - CuneiForm (Unix)
 
    ### logiciel gratuit mais non libre :
-        - ManaCount (Windows, Mac OS)(Freemium)
+        - ManaCount (Windows, Mac OS)[wikipedia_Freemium](https://fr.wikipedia.org/wiki/Freemium)
         - Moredata (Windoxs)
         - MoredataFast (Windows)
 
