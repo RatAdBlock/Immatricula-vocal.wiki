@@ -5,8 +5,20 @@ La lecture d'une plaque d'immatriculation requiert de passer par un logiciel de 
 1.	Localiser la plaque sur l'image
 2.	Compenser l'orientation de l'image et les dimensions
 3.	Ajuster l'intensité et le contraste de l'image
-4.	Localiser les caractères
-5.	Identification des caractères
+4.	Localiser les caractères (segmentation)
+5.	Identification des caractères (reconnaissance)
+
+
+         
+
+
+
+## Identification des caractères :
+
+       * Classification par caractéristique (Feature) : La forme du charactère est décomposée en plusieurs vecteurs numérique de façon à obtenir un nuage de point. Ce nuage de point est ensuite comparée à ceux référencés. La comparaison se fait souvent par un système de réseaux de neurones
+
+       * Méthode métriques
+       * Méthode statistique
 
 
 ## Difficulté pouvant être rencontrés (pris sur Wikipédia) :
