@@ -54,6 +54,17 @@ corresponde à telle caractère.
         - Moredata (Windoxs)
         - MoredataFast (Windows)
 
+   ## logiciel payant :
+        Ad'doc IIM (Windows)
+        BotServer de Multimédia SOLUTIONS (Windows, Linux)
+        Adobe Acrobat Professional (Windows, Mac OS)
+        ExactScan ExactScan Pro et OCRKit (Mac OS)
+        ABBYY FineReader (Unix, Windows, Mac OS)
+        Nuance Omnipage (Windows) 
+        I.R.I.S. Readiris (Unix, Windows, Mac OS)
+        Nicomsoft OCR (Windows, Unix)
+        Omnipage PRO (Windows 95 et suivants)
+
 
 
 
