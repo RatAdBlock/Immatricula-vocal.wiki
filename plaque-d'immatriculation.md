@@ -26,7 +26,7 @@ comprenant les caractères possible.
 
        * Méthode statistique :
  méthode statistique pour déterminer la probabilité que telle entité
-correspondent à telle caractère.
+corresponde à telle caractère.
 
 
 ## Difficulté pouvant être rencontrés (pris sur Wikipédia) :
