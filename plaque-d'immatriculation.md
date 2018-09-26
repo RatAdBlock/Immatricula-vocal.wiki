@@ -14,14 +14,16 @@ algorithme (pris sur Wikipédia)
 5.	Identification des caractères
 
 
-Difficulté pouvant être rencontrés (pris sur wikipédia) :
-•	Mauvaise résolution de l'image (véhicule loins ou mauvaise qualité de la caméra)
-•	Image floue du à la vitesse du véhicule
-•	Mauvais éclairage, reflet, ombre
-•	Objet masquant une partie de la plaque : une barre de remorquage, de la poussière
-•	Police de caractère non reconnue par le système
-•	la surchauffe des caméras
-•	Des techniques de fraude
+Difficulté pouvant être rencontrés (pris sur Wikipédia) :
+
+      * Mauvaise résolution de l'image (véhicule loins ou mauvaise qualité de la caméra)
+      * Image floue du à la vitesse du véhicule
+      * Mauvais éclairage, reflet, ombre
+      * Objet masquant une partie de la plaque : une barre de remorquage, de la poussière
+      * Police de caractère non reconnue par le système
+      * la surchauffe des caméras
+      * Des techniques de fraude
+
 
 
 
