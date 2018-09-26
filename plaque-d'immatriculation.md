@@ -1,11 +1,11 @@
-# logiciel libre :
+## logiciel libre :
    - GOCR
    - OCRopus
    - Tesseract 
 
 
 
-algorithme (pris sur Wikipédia)
+## algorithme (pris sur Wikipédia)
 
 1.	Localiser la plaque sur l'image
 2.	Compenser l'orientation de l'image et les dimensions
@@ -14,7 +14,7 @@ algorithme (pris sur Wikipédia)
 5.	Identification des caractères
 
 
-Difficulté pouvant être rencontrés (pris sur Wikipédia) :
+## Difficulté pouvant être rencontrés (pris sur Wikipédia) :
 
       * Mauvaise résolution de l'image (véhicule loins ou mauvaise qualité de la caméra)
       * Image floue du à la vitesse du véhicule
@@ -23,8 +23,6 @@ Difficulté pouvant être rencontrés (pris sur Wikipédia) :
       * Police de caractère non reconnue par le système
       * la surchauffe des caméras
       * Des techniques de fraude
-
-
 
 
 
