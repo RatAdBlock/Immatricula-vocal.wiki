@@ -1,9 +1,4 @@
-## logiciel libre :
-   - GOCR
-   - OCRopus
-   - Tesseract 
-
-
+La lecture d'une plaque d'immatriculation requiert de passer par un logiciel de reconnaissance optique de caractère (optical character recognition) => 
 
 ## algorithme (pris sur Wikipédia)
 
@@ -27,3 +22,14 @@
 
 
 
+
+## logiciel libre :
+   - GOCR
+   - OCRopus
+   - Tesseract 
+
+
+
+
+## sources :
+https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caractères  
