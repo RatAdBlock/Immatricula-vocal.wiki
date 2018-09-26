@@ -15,15 +15,16 @@ La lecture d'une plaque d'immatriculation requiert de passer par un logiciel de 
 
 ## Identification des caractères :
 
-       * Classification par caractéristique (Feature) : La forme du charactère est décomposée en plusieurs vecteurs
-numérique de façon à obtenir un nuage de point. Ce nuage de point est ensuite comparée à ceux référencés. La comparaison
+       * Classification par caractéristique (Feature) : La forme du charactère
+ est décomposée en plusieurs vecteurs numérique de façon à obtenir un nuage
+de point. Ce nuage de point est ensuite comparée à ceux référencés. La comparaison
 se fait souvent par un système de réseaux de neurones
 
-       * Méthode métriques : Compare la forme au moyen d'algorithme de distance avec une base de donnée comprenant les
-caractères possible.
+       * Méthode métriques : Compare la forme au moyen d'algorithme de
+distance avec une base de donnée comprenant les caractères possible.
 
-       * Méthode statistique : méthode statistique pour déterminer la probabilité que telle entité correspondent à telle
-caractère.
+       * Méthode statistique : méthode statistique pour déterminer la probabilité
+ que telle entité correspondent à telle caractère.
 
 
 ## Difficulté pouvant être rencontrés (pris sur Wikipédia) :
