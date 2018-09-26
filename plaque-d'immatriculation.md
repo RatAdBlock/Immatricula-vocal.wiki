@@ -1,4 +1,4 @@
-La lecture d'une plaque d'immatriculation requiert de passer par un logiciel de reconnaissance optique de caractère (optical character recognition) => 
+La lecture d'une plaque d'immatriculation requiert de passer par un logiciel de reconnaissance optique de caractère (optical character recognition)
 
 ## algorithme (pris sur Wikipédia)
 
