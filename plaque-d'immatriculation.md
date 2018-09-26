@@ -1,4 +1,4 @@
-logiciel libre :
+# logiciel libre :
    - GOCR
    - OCRopus
    - Tesseract 
