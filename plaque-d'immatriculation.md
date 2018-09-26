@@ -70,4 +70,5 @@ corresponde à telle caractère.
 
 
 ## sources :
-https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caractères  
+https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caractères
+https://fr.wikipedia.org/wiki/Lecture_automatique_de_plaques_minéralogiques 
