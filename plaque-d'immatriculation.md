@@ -29,7 +29,7 @@ comprenant les caractères possible.
 corresponde à telle caractère.
 
 
-## Difficulté pouvant être rencontrées (pris sur Wikipédia) :
+## Difficultés pouvant être rencontrées (pris sur Wikipédia) :
 
       * Mauvaise résolution de l'image (véhicule loins ou mauvaise qualité de la caméra)
       * Image floue du à la vitesse du véhicule
