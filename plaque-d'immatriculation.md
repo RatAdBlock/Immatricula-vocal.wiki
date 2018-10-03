@@ -66,6 +66,9 @@ corresponde à telle caractère.
         Omnipage PRO (Windows 95 et suivants)
 
 
+On a essayé un logiciel appelé OCRFeeder.Le logiciel permet de reconnaitre un texte sur une image et de l'afficher dans un document texte par exemple. Nous avons essayé en écrivant sur un document texte, une fois le texte écrit sur le document on l'a donc exporté en pdf pour qu'ensuite le logiciel puisse reconnaître les caractères sur le pdf. Avec une police de base sur le document texte le logiciel réécrivais bien le texte affiché mais avec une police spéciale le logiciel n'arrivait pas à reconnaître toutes les lettres.Dans notre cas, par exemple, le logiciel n'arrivait pas à bien reconnaître les lettres d'une plaque. Ce qui est problématique vu que nous voulons lire les plaques d'immatriculations.
+
+
 
 
 
