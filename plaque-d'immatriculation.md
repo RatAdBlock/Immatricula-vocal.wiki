@@ -72,7 +72,8 @@ Installation du logiciel OpenALPR sur Windows effectué.
 Test avec un vidéo d'une plaque, le logiciel reconnait bien la plaque. Enregistre la plaque sur le cloud sur le site OpenALPR et ensuite j'ai exporté les résultats en format .csv donc en fichier texte qui peut être lu par des tableaur.
 
 
-
+commande : curl -X POST -F image=@/car1.jpg 'https://api.openalpr.com/v2/recognize?recognize_vehicle=1&country=us&secret_key=sk_DEMODEMODEMODEMODEMODEMO'
+http://doc.openalpr.com/cloud_api.html 
 
 
 
